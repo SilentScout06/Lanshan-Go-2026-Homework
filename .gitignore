@@ -27,3 +27,16 @@ Homework_lesson01/LV2/LV2
 Homework_lesson01/LV0_13/LV0_13
 Homework_lesson01/LV0_14/LV0_14
 Homework_lesson02/LV0/Source01/Source01
+Homework_lesson02/LV1/Source01/Source01
+Homework_lesson02/LV1/Source02/Source02
+Homework_lesson02/LV1/Source03/Source03
+Homework_lesson02/LV1/Source04/Source04
+Homework_lesson02/LV1/Source04-1/Source04-1
+Homework_lesson02/LV1/Source05/Source05
+Homework_lesson02/LV1/Source06/Source06
+Lesson02-Extra/Practise01/Source01/Source01
+Lesson02-Extra/Practise01/Source02/Source02
+Lesson03/Practise01/Source01/Source01
+
+# 建议以后改用 `go build -o bin/程序名`，产物统一进 bin/，就不必逐条追加了
+bin/
