@@ -32,7 +32,7 @@ func main() {
 			Age:  18,
 		},
 		// Grade: grade('A'),
-		Grade: "A",
+		Grade: grade('A'),
 		Citizen: Citizen{
 			Name:         "LaiSiyu",
 			Native_place: "Guangdong",

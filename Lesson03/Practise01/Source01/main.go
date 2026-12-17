@@ -20,5 +20,5 @@ func main() {
 	fmt.Printf("map 的类型: %T(%%T)\n", m)
 
 	// 占位符可以带宽度和精度
-	fmt.Printf("")
+	fmt.Printf("%5d|%-5d|%05d\n", 42, 42, 42)
 }
